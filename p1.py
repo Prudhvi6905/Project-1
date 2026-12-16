@@ -1,1 +1,1 @@
-print("this is a first python code")
+print("My first Git and GitHub project")
